@@ -1,0 +1,36 @@
+
+
+
+
+#title{
+    color: aqua;
+}
+
+#HIM{
+    color: brown;
+}
+
+#HER{
+    color: blue;
+}
+
+.THEM{
+    color: blueviolet;
+}
+
+.label{
+    color: aquamarine;
+}
+
+.box{
+    border-radius: 50px;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}   
+
+.forimg{
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+}
